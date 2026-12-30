@@ -1,0 +1,7 @@
+implementation,threads,mean_ms,stddev_ms,speedup,self_speedup,efficiency,karp_flatt,amdahl
+sequential,1,169.4970,9.0197,1.0000,NaN,1.0000,NaN,NaN
+parallel,1,265.6368,20.3328,0.6381,1.0000,0.6381,NaN,1.0000
+parallel,2,121.1301,1.5924,1.3993,2.1930,0.6996,0.4293,1.8018
+parallel,4,57.3713,1.8782,2.9544,4.6301,0.7386,0.1180,3.0074
+parallel,8,30.1708,0.2996,5.6179,8.8044,0.7022,0.0606,4.5194
+parallel,14,20.9472,0.8271,8.0916,12.6813,0.5780,0.0562,5.7607

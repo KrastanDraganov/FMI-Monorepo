@@ -1,0 +1,19 @@
+# Run with: java -jar target/parallel-dfs.jar client < samples/demo-session.txt
+PING
+LOADFILE small samples/small-undirected.txt
+DFS small 0 2 5
+COMPONENTS small 4
+LOADFILE dag samples/directed-dag.txt
+DFS dag 0 0 6
+DFS dag 0 4 7
+GENERATE big RANDOM 1000000 5000000 42
+INFO big
+DFS big 0 0
+DFS big 0 8
+COMPONENTS big 8
+DFS small 99 1
+DFS small 0 1000
+GENERATE bad;name PATH 10
+LIST
+DROP small
+QUIT
